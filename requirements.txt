@@ -1,0 +1,10 @@
+trl>=1.5,<2
+transformers
+peft
+bitsandbytes
+accelerate
+datasets
+scikit-learn
+scipy
+pandas
+matplotlib
